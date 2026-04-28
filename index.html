@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Grace">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#ECF2ED">
+<link rel="apple-touch-icon" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHBwgHBgoICAgLCgoLDhgQDg0NDh0VFhEYIx8lJCIfIiEmKzcvJik0KSEiMEExNDk7Pj4+JS5ESUM8SDc9Pjv/2wBDAQoLCw4NDhwQEBw7KCIoOzs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozs7Ozv/wAARCADIAMgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC5RRRWJxhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFPiiknkEcalmPQCtm20KJQDcOXb+6pwBQaQpSnsYdFdZHZ20Q/d26D325omtYJ12ywo34YP507HR9Ulbc5Oip723FrdyQqchTwT6GoKRyNNOzCiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABTkRpZFRBuZjgCm1s6FajDXTDn7qf1NBpThzysX7GySygCDBc8u3qf8Kralqn2U+TDgy9yei//Xq9czi2tpJj/CMgep7VybMzuXY5Zjkn1NNnZXqezioxJJLqeZsyTOx92qWHUruBSqTEj0b5sfnVWrmm2KX0kiu7LtXI2/WkccHNy916lV3aRy7sWZjkk96bV+40s206rLOiRMDiRgfyx60jacHgaW1uUuNnLKAQRQDpzuyjRRTjFIF3GNwPUqaDMbRRRQAUVJFbTzAmKF3A7qtRkEHB4IoHZhRRVq2025ul3IgVOzMcA0BGLk7Iq0Vfl0a7ijL/ACOFGSFPNUKByhKO6CinxwyTNtijZz6KM06W2ngAMsLoD0LCgVna5FRRRQIKKKKACiiigArqdPQJp8AH9wH8+a5aun0uUS6dCe6jafwpo68J8TKmvSlbeKIfxtk/h/8ArrDrb1+ItFFMBwhKn8f/ANVYlJkYm/tGFa2gA+fMe2wfzrJrpNJszaWxLjEknJHoOwoQYeLdRPsM1wA6fk9Q4xTNDg22jynrIcD6D/Jo11i0MMK8tI/A/wA/WtCCEQQRwr0RQKfU61G9ZvsVo4LTS4PMbAx1dhkk+1VX8QLuwluzL6s2KoaneG7ujg/u4zhR/WqdFznnXafLDRFq9nt7mRXggaJz94cYP0rQs9Jigj8+9K8c7CeF+vrVfRLdZbtpGGREMge56VJd+dql+YIifJiOCew9TQKCVvaSV29kbEE0U8QeE5TOAcYHHpXOaoFGpTbfXn645rftpIRI1nF/ywUA/wCf89a5uXfc3kpRWdmc8AZ70M0xDvBIs6TZLdXBaQZjj5I9T2FaGqak1oVhgwJCMk4+6Kfo8Rgt3iddsofLDPPIGKydW3DUpd3fGPpijoJ3pUdN2QzXdxOMSzOw9CePyotbdrq5SFTjceT6DuabBbzXL7YY2c+3QfjWtpcEdrfNG0yvMUOQvReRxnuaRhCDnJc2xNPcx6cEtLSHfKwyFH8z6motSuHi00QXDK1xLyQo+6M5/wDrU7U797OYrFAqu6j98w61lRwXF47SsTt6vK5wB+NM3qTabhH/AIYr0UrABiAcgHg460lI4gooooAKKKKACtHSb9bWQxSnETnr/dNZ1FBUJODujsCEkTBCujD6giqT6LZOchXT2VuKwoLy4tuIZWUenUflVn+2b7GN6fXYKdzs+sU5L3ka0dhZWI84qBt53yNnFT204uYfOUEIxO3PUj1rl5rme4OZZGcjpk8CuohC2tmgbhY4xn8BzQjSjUUm+VWSKh23GuBTyLaPOP8AaP8A+urN9N9nspZO4XA+p4FYdlf+VqLXEudsud3tmretXccltFHFIrh23Hac8CgmNVckpdTGooopHnlvTrz7Fc72BKMMMB/Or82r20MHl2SYY9PlwF9/c1i0UGsa0oxsia2u5bW485Dlj97d/F9auS63MUKwxJCT1Ycms2igmNScVZMmhvJ4JjMkh3t97PO761oHWYpVH2iySRh0OQf51k0UDjVnHRMv3GrTSp5cKrBH6J1/OqKMyMHRirA5BHUUlFBMpyk7tmimt3ATbJHFL7sKrXN9Pd4Er/KOiKMAVXooG6k2rNhRRRQQFFFFABRRRQAUUUUAFFFFAEtrH5t1FH/ecD9a1tZv18s2sTAkn5yOw9KxASDkHBooNI1HGLiuoUUUUGYUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQB//9k=">
+<link rel="icon" href="data:image/jpeg;base64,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">
+<title>Grace</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;font-family:'DM Sans',sans-serif;color:#1E3228;background:#ECF2ED}
+body{position:relative}
+
+.aurora{position:fixed;inset:0;z-index:0;overflow:hidden;background:linear-gradient(155deg,#ECF2ED 0%,#F2EDEB 25%,#EBF1EC 50%,#F0ECEA 75%,#EDF3EE 100%)}
+.aurora-l1{position:absolute;inset:-60%;width:220%;height:220%;background:conic-gradient(from 0deg at 38% 42%,transparent 0deg,rgba(58,125,92,0.10) 25deg,transparent 60deg,rgba(168,197,174,0.14) 140deg,transparent 185deg,rgba(45,94,74,0.08) 265deg,transparent 305deg);animation:a1 30s ease-in-out infinite}
+.aurora-l2{position:absolute;inset:-50%;width:200%;height:200%;background:conic-gradient(from 130deg at 58% 56%,transparent 0deg,rgba(200,160,160,0.14) 35deg,transparent 80deg,rgba(220,185,185,0.18) 170deg,transparent 225deg,rgba(190,150,155,0.10) 310deg,transparent 360deg);animation:a2 24s ease-in-out infinite}
+.aurora-l3{position:absolute;inset:-55%;width:210%;height:210%;background:conic-gradient(from 250deg at 45% 40%,transparent 0deg,rgba(136,178,148,0.12) 35deg,transparent 80deg,rgba(94,174,126,0.06) 165deg,transparent 215deg,rgba(200,230,211,0.08) 290deg,transparent 340deg);animation:a3 20s ease-in-out infinite}
+
+@keyframes a1{0%{transform:translate(-20%,-10%) rotate(0) scale(1)}25%{transform:translate(10%,-20%) rotate(45deg) scale(1.08)}50%{transform:translate(20%,10%) rotate(90deg) scale(.95)}75%{transform:translate(-10%,20%) rotate(135deg) scale(1.04)}100%{transform:translate(-20%,-10%) rotate(180deg) scale(1)}}
+@keyframes a2{0%{transform:translate(15%,10%) rotate(0) scale(1.04)}25%{transform:translate(-15%,25%) rotate(-60deg) scale(.92)}50%{transform:translate(-25%,-15%) rotate(-120deg) scale(1.08)}75%{transform:translate(20%,-10%) rotate(-180deg) scale(1)}100%{transform:translate(15%,10%) rotate(-240deg) scale(1.04)}}
+@keyframes a3{0%{transform:translate(0,20%) rotate(0) scale(1)}33%{transform:translate(25%,-15%) rotate(80deg) scale(1.12)}66%{transform:translate(-20%,-5%) rotate(160deg) scale(.92)}100%{transform:translate(0,20%) rotate(240deg) scale(1)}}
+
+.app{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:env(safe-area-inset-top) 16px 0;padding-bottom:80px}
+
+.glass{background:rgba(255,255,255,0.40);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.50);border-radius:14px;padding:14px}
+
+.affirm{font-family:'DM Serif Display',serif;font-style:italic;font-size:14px;color:#9AB0A0;text-align:center;padding:12px 0 8px}
+
+.header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:4px}
+.greeting{font-size:13px;color:#5C7A68}
+.name{font-family:'DM Serif Display',serif;font-size:26px;line-height:1.2}
+.date{font-size:12px;color:#5C7A68;text-align:right}
+.notif{position:relative;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.50);border:1px solid rgba(255,255,255,0.6);display:flex;align-items:center;justify-content:center}
+.notif-dot{position:absolute;top:-2px;right:-2px;width:10px;height:10px;border-radius:50%;background:#B8787A;border:2.5px solid white}
+
+.ring-wrap{display:flex;justify-content:center;margin:8px 0}
+.ring-container{position:relative;width:220px;height:220px}
+.ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.phase-label{font-size:9px;color:#B8787A;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.day-num{font-family:'DM Serif Display',serif;font-size:32px;line-height:1}
+.day-sub{font-size:10px;color:#5C7A68;margin-top:3px}
+
+.legend{display:flex;justify-content:center;gap:12px;margin:4px 0 14px}
+.legend-item{display:flex;align-items:center;gap:4px}
+.legend-dot{width:6px;height:6px;border-radius:50%}
+.legend-text{font-size:9px;color:#9AB0A0}
+.legend-text.active{color:#1E3228;font-weight:600}
+
+.actions{display:flex;gap:8px;margin-bottom:12px}
+.action-card{flex:1;border-radius:14px;padding:12px 6px;text-align:center;background:rgba(255,255,255,0.40);border:1px solid rgba(255,255,255,0.50)}
+.action-title{font-size:14px;font-weight:600}
+.action-sub{font-size:10px;margin-top:2px}
+
+.insights{margin-bottom:12px}
+.insights-header{display:flex;align-items:center;gap:6px;margin-bottom:10px}
+.insights-dot{width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,#6A9A70,#5A8C62);display:flex;align-items:center;justify-content:center}
+.insights-dot-inner{width:4px;height:4px;border-radius:50%;background:white}
+.insights-title{font-family:'DM Serif Display',serif;font-size:15px}
+.insights-body{font-size:13px;color:#3A5A45;line-height:1.55;margin-bottom:8px}
+.tip{border-radius:10px;padding:10px 12px;margin-bottom:6px;font-size:11px;color:#5C7A68;line-height:1.45}
+
+.meals-title{font-size:15px;font-weight:700;color:#3A5A45;margin-bottom:10px}
+.meals-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.meal-card{border-radius:12px;padding:12px;border:1px solid}
+.meal-accent{display:flex;align-items:center;gap:5px;margin-bottom:5px}
+.meal-bar{width:3px;height:12px;border-radius:1px}
+.meal-label{font-size:8px;font-weight:700;letter-spacing:0.8px;text-transform:uppercase}
+.meal-name{font-size:13px;font-weight:600;line-height:1.25}
+
+.nav{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,0.60);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,0.5);display:flex;justify-content:space-around;padding:8px 0 env(safe-area-inset-bottom,20px);z-index:10}
+.nav-item{display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.nav-item svg{width:20px;height:20px}
+.nav-label{font-size:10px}
+.nav-active{color:#5A8C62;font-weight:600}
+.nav-inactive{color:#9AB0A0}
+</style>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('data:application/javascript,self.addEventListener("fetch",e=>e.respondWith(fetch(e.request)))',{scope:'/'})}
+</script>
+</head>
+<body>
+
+<div class="aurora">
+  <div class="aurora-l1"></div>
+  <div class="aurora-l2"></div>
+  <div class="aurora-l3"></div>
+</div>
+
+<div class="app">
+  <p class="affirm">Your body knows what it needs.</p>
+
+  <div style="display:flex;justify-content:space-between;margin-bottom:2px">
+    <span class="greeting">Good morning,</span>
+    <span class="date">Monday, 14 April</span>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+    <span class="name">Aoife</span>
+    <div class="notif">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5A8C62" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+      <div class="notif-dot"></div>
+    </div>
+  </div>
+
+  <div class="ring-wrap">
+    <div class="ring-container">
+      <svg width="220" height="220" viewBox="0 0 220 220">
+        <g transform="rotate(-90,110,110)">
+          <circle cx="110" cy="110" r="72" fill="none" stroke="rgba(0,0,0,0.04)" stroke-width="6"/>
+          <circle cx="110" cy="110" r="72" fill="none" stroke="#B8787A" stroke-width="6" stroke-dasharray="80.8 371.8"/>
+          <circle cx="110" cy="110" r="72" fill="none" stroke="#5A8C62" stroke-width="6" stroke-dasharray="129.5 323.1" stroke-dashoffset="-80.8"/>
+          <circle cx="110" cy="110" r="72" fill="none" stroke="#C9A84C" stroke-width="6" stroke-dasharray="48.5 404.1" stroke-dashoffset="-210.3"/>
+          <circle cx="110" cy="110" r="72" fill="none" stroke="#6A82A0" stroke-width="6" stroke-dasharray="194.3 258.3" stroke-dashoffset="-258.8"/>
+          <circle cx="110" cy="110" r="50" fill="none" stroke="rgba(0,0,0,0.04)" stroke-width="4"/>
+          <circle cx="110" cy="110" r="50" fill="none" stroke="#5A8C62" stroke-width="4" stroke-dasharray="138 176.1" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <div class="ring-center">
+        <div class="phase-label">MENSTRUAL</div>
+        <div class="day-num">Day 1</div>
+        <div class="day-sub">5d left</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#B8787A"></div><span class="legend-text active">Menstrual</span></div>
+    <div class="legend-item"><div class="legend-dot" style="background:#5A8C62"></div><span class="legend-text">Follicular</span></div>
+    <div class="legend-item"><div class="legend-dot" style="background:#C9A84C"></div><span class="legend-text">Ovulatory</span></div>
+    <div class="legend-item"><div class="legend-dot" style="background:#6A82A0"></div><span class="legend-text">Luteal</span></div>
+  </div>
+
+  <div class="actions">
+    <div class="action-card"><div class="action-title">Fast</div><div class="action-sub" style="color:#5A8C62">Start</div></div>
+    <div class="action-card"><div class="action-title">Fitness</div><div class="action-sub" style="color:#B8787A">Low</div></div>
+    <div class="action-card"><div class="action-title">Food</div><div class="action-sub" style="color:#C9A84C">View guide</div></div>
+  </div>
+
+  <div class="glass insights">
+    <div class="insights-header">
+      <div class="insights-dot"><div class="insights-dot-inner"></div></div>
+      <span class="insights-title">Today's Insights</span>
+    </div>
+    <p class="insights-body">Your body is recovering. Gentle support helps your energy and comfort.</p>
+    <div class="tip" style="background:rgba(90,140,98,0.06)">A 12-hour overnight fast is gentle enough. Avoid longer fasts during menstruation.</div>
+    <div class="tip" style="background:rgba(184,120,122,0.06)">Low intensity today: gentle yoga, nature walks, or stretching.</div>
+  </div>
+
+  <div class="meals-title">Today's Meals</div>
+  <div class="meals-grid">
+    <div class="meal-card" style="background:rgba(232,168,56,0.07);border-color:rgba(232,168,56,0.15)">
+      <div class="meal-accent"><div class="meal-bar" style="background:#E8A838"></div><span class="meal-label" style="color:#E8A838">Breakfast</span></div>
+      <div class="meal-name">Spinach & Feta Omelette</div>
+    </div>
+    <div class="meal-card" style="background:rgba(90,140,98,0.07);border-color:rgba(90,140,98,0.15)">
+      <div class="meal-accent"><div class="meal-bar" style="background:#5A8C62"></div><span class="meal-label" style="color:#5A8C62">Lunch</span></div>
+      <div class="meal-name">Lentil & Sweet Potato Soup</div>
+    </div>
+    <div class="meal-card" style="background:rgba(106,130,160,0.07);border-color:rgba(106,130,160,0.15)">
+      <div class="meal-accent"><div class="meal-bar" style="background:#6A82A0"></div><span class="meal-label" style="color:#6A82A0">Dinner</span></div>
+      <div class="meal-name">Salmon with Roasted Veg</div>
+    </div>
+    <div class="meal-card" style="background:rgba(184,120,122,0.07);border-color:rgba(184,120,122,0.15)">
+      <div class="meal-accent"><div class="meal-bar" style="background:#B8787A"></div><span class="meal-label" style="color:#B8787A">Snack</span></div>
+      <div class="meal-name">Dark Chocolate & Almonds</div>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="nav-item nav-active">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+    <span class="nav-label">Today</span>
+  </div>
+  <div class="nav-item nav-inactive">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 22c4-3 7-6.5 7-10.5C19 7 15.87 3 12 2c-1 3-2.5 5-4 6.5C6.5 10 5 12 5 14.5 5 18 8 22 12 22z"/></svg>
+    <span class="nav-label">Fast</span>
+  </div>
+  <div class="nav-item nav-inactive">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 12h16a1 1 0 010 2H4a1 1 0 010-2z"/><path d="M5 14c0 4 3.5 6 7 6s7-2 7-6"/><path d="M9 8c0-1 .5-2 1.5-2M12 6c0-1.5.5-3 2-3"/></svg>
+    <span class="nav-label">Food</span>
+  </div>
+  <div class="nav-item nav-inactive">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 5v14M18 5v14M6 12h12M3 8v8M21 8v8"/></svg>
+    <span class="nav-label">Fitness</span>
+  </div>
+  <div class="nav-item nav-inactive">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+    <span class="nav-label">Settings</span>
+  </div>
+</div>
+
+<script>
+// Manifest injection for PWA
+const manifest = {
+  name: "Grace",
+  short_name: "Grace",
+  start_url: ".",
+  display: "standalone",
+  background_color: "#ECF2ED",
+  theme_color: "#ECF2ED",
+  icons: [{ src: document.querySelector('link[rel="apple-touch-icon"]').href, sizes: "192x192", type: "image/jpeg" }]
+};
+const blob = new Blob([JSON.stringify(manifest)], {type: 'application/json'});
+const link = document.createElement('link');
+link.rel = 'manifest';
+link.href = URL.createObjectURL(blob);
+document.head.appendChild(link);
+</script>
+</body>
+</html>
